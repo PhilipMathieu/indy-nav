@@ -200,7 +200,7 @@
     "closingDateSource": "https://www.ski-glenshee.co.uk/ski-Scotland-visitor-information",
     "closingDateConfidence": "low",
     "closingDateReasoning": "Page says \"Winter Season 2026: 19th December - April, 2027\" (using the final day of April as the approximate closing month)",
-    "lastUpdated": "2026-12-06T19:13:40.035Z",
+    "lastUpdated": "2026-12-08T00:24:56.869Z",
     "websiteUrl": "https://www.ski-glenshee.co.uk/Winter"
   },
   {
@@ -236,6 +236,23 @@
     "closingDateReasoning": "Page states under Spring Skiing 'OlaExpressen will be open on Saturday, April 24, 2027.'",
     "lastUpdated": "2026-11-23T18:25:15.620Z",
     "websiteUrl": "https://beito.com/en/frontpage/"
+  },
+  {
+    "id": "jay-peak-resort",
+    "name": "Jay Peak Resort",
+    "region": "East",
+    "state": "VT",
+    "season": "2026-27",
+    "openingDate": "2026-11-27",
+    "openingDateSource": "https://jaypeakresort.com",
+    "openingDateConfidence": "high",
+    "openingDateReasoning": "Page says 'Nov 27 A Day For The Devoted All Day Day for the Devoted will kick-off the 2026+27 Ski/Ride Season with free lift tickets...'",
+    "closingDate": "2027-04-24",
+    "closingDateSource": "https://jaypeakresort.com",
+    "closingDateConfidence": "high",
+    "closingDateReasoning": "Page lists events under the schedule as 'Nov 27 / Apr 24 Weekly Après Music All Day Stay loose after a long day on the slopes'",
+    "lastUpdated": "2026-12-08T00:25:06.996Z",
+    "websiteUrl": "https://jaypeakresort.com"
   },
   {
     "id": "kvitfjell",
@@ -413,15 +430,15 @@
     "region": "Rockies",
     "state": "CO",
     "season": "2026-27",
-    "openingDate": "2026-12-12",
-    "openingDateSource": "https://www.skikendall.com/",
+    "openingDate": "2026-12-05",
+    "openingDateSource": "https://www.skikendall.com/hours-events",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says 'Tentative Opening Date is December 12th , 2026.'",
+    "openingDateReasoning": "The schedule states 'Tentative opening December 5th (subject to natural snow conditions)' and 'Expected open date: December 5th, 2027' (with 2027 being a typo for the 2026/27 season context, and another page mentioning December 12th as tentative).",
     "closingDate": "2027-04-04",
     "closingDateSource": "https://www.skikendall.com/hours-events",
     "closingDateConfidence": "high",
     "closingDateReasoning": "Page says 'Expected closing day: 4/4/27'",
-    "lastUpdated": "2026-12-06T19:15:37.543Z",
+    "lastUpdated": "2026-12-08T00:25:12.516Z",
     "websiteUrl": "https://www.skikendall.com/"
   },
   {
@@ -464,15 +481,15 @@
     "region": "Midwest",
     "state": "ND",
     "season": "2026-27",
-    "openingDate": "2026-12-12",
+    "openingDate": "2026-12-18",
     "openingDateSource": "https://skibwp.com",
-    "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"Opening day: Sat, Dec 12 10AM - 5PM · Tentative Opening\"",
+    "openingDateConfidence": "high",
+    "openingDateReasoning": "Page explicitly states 'Opening day: Fri, Dec 18 3PM-9PM' for the 26/27 season.",
     "closingDate": "2027-04-03",
     "closingDateSource": "https://skibwp.com",
-    "closingDateConfidence": "medium",
-    "closingDateReasoning": "Page schedule lists the last operational date as \"Sat, Apr 3 Open 10AM - 5PM\"",
-    "lastUpdated": "2026-12-06T19:08:51.123Z",
+    "closingDateConfidence": "high",
+    "closingDateReasoning": "The April 2027 schedule lists the last operating day as 'Sat, Apr 3 Open 10AM - 5PM'.",
+    "lastUpdated": "2026-12-08T00:23:56.907Z",
     "websiteUrl": "https://skibwp.com"
   },
   {
@@ -508,6 +525,23 @@
     "closingDateReasoning": "Page lists winter acts operating dates as \"12/12/26 – 03/04/27\" indicating the season extends through early April.",
     "lastUpdated": "2026-11-28T16:09:51.759Z",
     "websiteUrl": "https://leukerbad.ch/en"
+  },
+  {
+    "id": "smugglers-notch-resort",
+    "name": "Smugglers' Notch Resort",
+    "region": "East",
+    "state": "VT",
+    "season": "2026-27",
+    "openingDate": "2026-12-11",
+    "openingDateSource": "https://www.smuggs.com/explore-smuggs",
+    "openingDateConfidence": "high",
+    "openingDateReasoning": "Page states 'Winter December 11, 2026 – April 3, 2027' for the 2026-2027 winter season.",
+    "closingDate": "2027-04-03",
+    "closingDateSource": "https://www.smuggs.com/explore-smuggs",
+    "closingDateConfidence": "high",
+    "closingDateReasoning": "Page states 'Winter December 11, 2026 – April 3, 2027' for the 2026-2027 winter season.",
+    "lastUpdated": "2026-12-08T00:29:12.382Z",
+    "websiteUrl": "https://www.smuggs.com/"
   },
   {
     "id": "paul-smiths-college-visitor-interpretive-center",
@@ -642,7 +676,7 @@
     "closingDateSource": "https://www.hochalmbahnen.at/en/winter/ski-pass-prices/ski-opening-prices",
     "closingDateConfidence": "medium",
     "closingDateReasoning": "Page lists peak season periods including '20.03.2027 - 29.03.2027', which is the latest date range provided for the winter season.",
-    "lastUpdated": "2026-12-06T19:22:00.499Z",
+    "lastUpdated": "2026-12-08T00:27:34.596Z",
     "websiteUrl": "https://www.hochalmbahnen.at/en/winter"
   },
   {
@@ -671,12 +705,12 @@
     "openingDate": "2026-12-19",
     "openingDateSource": "https://qkamura.or.jp/iwate/ski/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page states '2026/12/19(Sat)～2027/3/28(Sun) オープン(予定)'",
+    "openingDateReasoning": "Page says \"2026/12/19(Sat)～2027/3/28(Sun) オープン(予定)\"",
     "closingDate": "2027-03-28",
     "closingDateSource": "https://qkamura.or.jp/iwate/ski/",
     "closingDateConfidence": "medium",
-    "closingDateReasoning": "Page states '2026/12/19(Sat)～2027/3/28(Sun) オープン(予定)'",
-    "lastUpdated": "2026-12-06T19:06:51.741Z",
+    "closingDateReasoning": "Page says \"2026/12/19(Sat)～2027/3/28(Sun) オープン(予定)\"",
+    "lastUpdated": "2026-12-08T00:23:30.606Z",
     "websiteUrl": "https://qkamura.or.jp/iwate/ski/"
   },
   {
@@ -756,12 +790,12 @@
     "openingDate": "2026-12-17",
     "openingDateSource": "https://www.ninox.co.jp/sales/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page states '日中営業（予定） 2026/12/17（木）～2027/3/22（月・祝）' indicating the scheduled day-time operation start date.",
+    "openingDateReasoning": "Page says '日中営業（予定） 2026/12/17（木）～2027/3/22（月・祝）'",
     "closingDate": "2027-03-22",
     "closingDateSource": "https://www.ninox.co.jp/sales/",
     "closingDateConfidence": "medium",
-    "closingDateReasoning": "Page states '日中営業（予定） 2026/12/17（木）～2027/3/22（月・祝）' indicating the scheduled day-time operation end date.",
-    "lastUpdated": "2026-12-06T19:19:46.290Z",
+    "closingDateReasoning": "Page says '日中営業（予定） 2026/12/17（木）～2027/3/22（月・祝）'",
+    "lastUpdated": "2026-12-08T00:27:01.176Z",
     "websiteUrl": "https://www.ninox.co.jp/"
   },
   {
@@ -812,7 +846,7 @@
     "closingDateSource": "https://powderridgepark.com/",
     "closingDateConfidence": "medium",
     "closingDateReasoning": "Page says 'Winterfest happens on weekends from Nov. 27 through Dec. 20'",
-    "lastUpdated": "2026-12-06T19:21:42.115Z",
+    "lastUpdated": "2026-12-08T00:27:20.740Z",
     "websiteUrl": "https://powderridgepark.com/"
   },
   {
@@ -877,8 +911,8 @@
     "closingDate": null,
     "closingDateSource": "https://arcticvalley.org/conditions",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the provided pages.",
-    "lastUpdated": "2026-12-06T19:07:12.023Z",
+    "closingDateReasoning": "No closing date found for the 2026-27 ski season.",
+    "lastUpdated": "2026-12-08T00:23:42.544Z",
     "websiteUrl": "https://arcticvalley.org"
   },
   {
@@ -975,8 +1009,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.bearvalley.com/conditions",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned in the provided text.",
-    "lastUpdated": "2026-12-04T19:39:27.429Z",
+    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the provided pages.",
+    "lastUpdated": "2026-12-08T00:23:49.476Z",
     "websiteUrl": "https://www.bearvalley.com/"
   },
   {
@@ -1320,12 +1354,12 @@
     "openingDate": "2026-12-12",
     "openingDateSource": "https://camdensnowbowl.com/current-conditions/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says 'we are feeling good about hitting our target opening day of December 12'",
+    "openingDateReasoning": "Page says \"target opening day of December 12\" and \"Projected Opening Day: 12/12/26\".",
     "closingDate": null,
     "closingDateSource": "https://camdensnowbowl.com/current-conditions/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the page.",
-    "lastUpdated": "2026-12-06T19:09:45.489Z",
+    "closingDateReasoning": "No closing date for the 2026-2027 ski season was found on the pages.",
+    "lastUpdated": "2026-12-08T00:24:03.010Z",
     "websiteUrl": "https://camdensnowbowl.com/"
   },
   {
@@ -1358,8 +1392,8 @@
     "closingDate": null,
     "closingDateSource": "https://skiday.app/ZV1tWz1WlToGZxO8f0sW/869223047443450/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the page.",
-    "lastUpdated": "2026-12-06T19:09:59.493Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the page.",
+    "lastUpdated": "2026-12-08T00:24:08.263Z",
     "websiteUrl": "https://www.canmore-ski.jp/"
   },
   {
@@ -1375,8 +1409,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.cannonmt.com/mountain-report",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date mentioned in the provided text.",
-    "lastUpdated": "2026-12-04T19:39:48.975Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the page.",
+    "lastUpdated": "2026-12-08T00:24:13.870Z",
     "websiteUrl": "https://www.cannonmt.com"
   },
   {
@@ -1403,14 +1437,14 @@
     "state": "AB",
     "season": "2026-27",
     "openingDate": "2026-12-11",
-    "openingDateSource": "https://www.skicastle.ca/event/openingday/",
+    "openingDateSource": "https://www.skicastle.ca/snowreport/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says 'TENTATIVE OPENING DAY (WINTER 26-27) December 11' and 'Pending some cooperation from Mother Nature, Castle Mountain Resort will be open on a 7 day / week basis starting on Friday, December 11, 2026.'",
+    "openingDateReasoning": "Page says \"December 11 TENTATIVE OPENING DAY (WINTER 26-27)\" and \"We plan to reopen on December 11, and operate 7 days a week from then on, conditions permitting.\"",
     "closingDate": null,
     "closingDateSource": "https://www.skicastle.ca/snowreport/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the provided pages.",
-    "lastUpdated": "2026-12-06T19:10:12.348Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season was found in the provided page contents.",
+    "lastUpdated": "2026-12-08T00:24:20.648Z",
     "websiteUrl": "https://www.skicastle.ca/"
   },
   {
@@ -1541,12 +1575,12 @@
     "openingDate": "2026-12-12",
     "openingDateSource": "https://www.christiemountain.com/trail-map",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "The source page states 'Tentative Opening 12/12/26' and 'Tentative Opening December 12th'.",
+    "openingDateReasoning": "Page states 'Tentative Opening 12/12/26'",
     "closingDate": null,
     "closingDateSource": "https://www.christiemountain.com/trail-map",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season was found in the provided source pages.",
-    "lastUpdated": "2026-12-06T19:11:01.715Z",
+    "closingDateReasoning": "No closing date mentioned in the provided text.",
+    "lastUpdated": "2026-12-08T00:24:28.308Z",
     "websiteUrl": "https://www.christiemountain.com/"
   },
   {
@@ -1639,14 +1673,14 @@
     "state": "CO",
     "season": "2026-27",
     "openingDate": "2026-12-12",
-    "openingDateSource": "https://www.cucharamountainpark.org/",
+    "openingDateSource": "https://www.cucharamountainpark.org/conditions-and-webcam",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"Tentative Opening Day is December 12th!\" for the 26-27 Winter Season",
+    "openingDateReasoning": "Page says \"Save the Date, 26-27 Winter Season Tentative Opening Day is December 12th!\"",
     "closingDate": null,
     "closingDateSource": "https://www.cucharamountainpark.org/conditions-and-webcam",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the page.",
-    "lastUpdated": "2026-12-06T19:11:36.091Z",
+    "closingDateReasoning": "No closing date for the 2026-2027 season was found in the text.",
+    "lastUpdated": "2026-12-08T00:24:34.209Z",
     "websiteUrl": "https://www.cucharamountainpark.org/"
   },
   {
@@ -1679,8 +1713,8 @@
     "closingDate": null,
     "closingDateSource": "https://sites.dartmouth.edu/skiway/mountain/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date or information provided on the source pages.",
-    "lastUpdated": "2026-12-06T19:11:48.986Z",
+    "closingDateReasoning": "No closing date mentioned in the source text.",
+    "lastUpdated": "2026-12-08T00:24:40.629Z",
     "websiteUrl": "https://sites.dartmouth.edu/skiway/"
   },
   {
@@ -1780,7 +1814,7 @@
     "closingDateSource": "https://www.lescontamines.com/winter",
     "closingDateConfidence": "low",
     "closingDateReasoning": "No closing date for the 2026-2027 season was found in the provided sources.",
-    "lastUpdated": "2026-12-06T19:12:22.988Z",
+    "lastUpdated": "2026-12-08T00:24:46.580Z",
     "websiteUrl": "https://www.lescontamines.com/winter"
   },
   {
@@ -1908,15 +1942,15 @@
     "region": "Rockies",
     "state": "NM",
     "season": "2026-27",
-    "openingDate": "2026-12-12",
+    "openingDate": "2026-12-19",
     "openingDateSource": "https://enchantedforestxc.com/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"Opening Day  DECEMBER 12 , 2026   DEPENDING ON SNOW CONDITIONS\"",
+    "openingDateReasoning": "Page says \"Opening Day DECEMBER 19 , 2026 Opening Day Dependent on Weather Conditions\"",
     "closingDate": null,
     "closingDateSource": "https://enchantedforestxc.com/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date is mentioned on the page.",
-    "lastUpdated": "2026-12-06T19:12:58.254Z",
+    "closingDateReasoning": "No closing date information is provided on the page.",
+    "lastUpdated": "2026-12-08T00:24:48.794Z",
     "websiteUrl": "https://enchantedforestxc.com/"
   },
   {
@@ -2111,12 +2145,12 @@
     "openingDate": "2026-12-12",
     "openingDateSource": "https://www.hatleypointe.com/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page states 'Our target date is 12/12/26!'",
+    "openingDateReasoning": "Page says 'Our target date is 12/12/26!'",
     "closingDate": null,
     "closingDateSource": "https://www.hatleypointe.com/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date mentioned for the 2026-27 ski season",
-    "lastUpdated": "2026-12-06T19:14:19.022Z",
+    "closingDateReasoning": "No closing date found on the page.",
+    "lastUpdated": "2026-12-08T00:25:01.723Z",
     "websiteUrl": "https://www.hatleypointe.com/"
   },
   {
@@ -2334,23 +2368,6 @@
     "websiteUrl": "https://www.innsbruck.info/en/skiing/ski-plus-city-pass.html"
   },
   {
-    "id": "jay-peak-resort",
-    "name": "Jay Peak Resort",
-    "region": "East",
-    "state": "VT",
-    "season": "2026-27",
-    "openingDate": "2026-11-27",
-    "openingDateSource": "https://jaypeakresort.com",
-    "openingDateConfidence": "high",
-    "openingDateReasoning": "Page says 'Nov 27 A Day For The Devoted All Day Day for the Devoted will kick-off the 2026+27 Ski/Ride Season with free lift tickets...'",
-    "closingDate": null,
-    "closingDateSource": "https://jaypeakresort.com",
-    "closingDateConfidence": "low",
-    "closingDateReasoning": "The text references events through April 24 ('Weekly Après Music... Nov 27 / Apr 24'), but does not explicitly state the final closing date for the 2026-27 ski season.",
-    "lastUpdated": "2026-12-04T19:40:49.644Z",
-    "websiteUrl": "https://jaypeakresort.com"
-  },
-  {
     "id": "kaunertal-glacier",
     "name": "Kaunertal Glacier",
     "region": "Europe",
@@ -2504,12 +2521,12 @@
     "openingDate": "2026-12-19",
     "openingDateSource": "https://www.lostvalleyski.com/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page states 'Plan to Open 12/19' and 'Opening dates and hours are subject to conditions.'",
+    "openingDateReasoning": "Page says 'Plan to Open 12/19' and 'Opening dates and hours are subject to conditions.'",
     "closingDate": null,
     "closingDateSource": "https://www.lostvalleyski.com/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the page.",
-    "lastUpdated": "2026-12-06T19:16:10.568Z",
+    "closingDateReasoning": "No closing date mentioned on the page.",
+    "lastUpdated": "2026-12-08T00:25:15.791Z",
     "websiteUrl": "https://www.lostvalleyski.com/"
   },
   {
@@ -2553,12 +2570,12 @@
     "openingDate": "2026-12-12",
     "openingDateSource": "https://www.magicmtn.com",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says 'Lifts Open December 12th or earlier' and 'Opening Day is still TBD based on the weather'",
+    "openingDateReasoning": "Page says 'SKI AREA: Lifts Open December 12th or earlier' but also states 'Opening Day is still TBD but will not be this weekend.'",
     "closingDate": null,
     "closingDateSource": "https://www.magicmtn.com/snow-report",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date mentioned for the 2026-27 season",
-    "lastUpdated": "2026-12-06T19:16:26.674Z",
+    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the provided pages.",
+    "lastUpdated": "2026-12-08T00:25:20.959Z",
     "websiteUrl": "https://www.magicmtn.com"
   },
   {
@@ -2619,12 +2636,12 @@
     "openingDate": "2026-12-12",
     "openingDateSource": "https://www.manningpark.com",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"Tentative ALPINE Opening December 12th\" weather and snow dependent",
+    "openingDateReasoning": "Page says \"Tentative ALPINE Opening December 12th weather and snow dependent\"",
     "closingDate": null,
     "closingDateSource": "https://www.manningpark.com/weather-webcams-and-trail-status/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information is mentioned on the page.",
-    "lastUpdated": "2026-12-06T19:16:50.665Z",
+    "closingDateReasoning": "No closing date is mentioned on the page.",
+    "lastUpdated": "2026-12-08T00:25:37.673Z",
     "websiteUrl": "https://www.manningpark.com"
   },
   {
@@ -2671,7 +2688,7 @@
     "closingDate": null,
     "closingDateSource": "https://www.maplelag.com/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:41:25.593Z",
+    "lastUpdated": "2026-12-08T00:25:39.600Z",
     "websiteUrl": "https://www.maplelag.com/"
   },
   {
@@ -2738,8 +2755,8 @@
     "closingDate": null,
     "closingDateSource": "https://massifdusud.net/en/discover/ski-conditions/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "The provided page content contains no information regarding the 2026-27 ski season closing date.",
-    "lastUpdated": "2026-12-06T19:17:31.016Z",
+    "closingDateReasoning": "The page does not contain any information about the 2026-27 closing date.",
+    "lastUpdated": "2026-12-08T00:25:43.516Z",
     "websiteUrl": "https://massifdusud.net/en/"
   },
   {
@@ -2768,12 +2785,10 @@
     "openingDate": null,
     "openingDateSource": "https://www.middleburysnowbowl.com/conditions/",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "The page contents are empty and do not contain any information regarding the 2026-27 ski season opening date.",
     "closingDate": null,
     "closingDateSource": "https://www.middleburysnowbowl.com/conditions/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "The page contents are empty and do not contain any information regarding the 2026-27 ski season closing date.",
-    "lastUpdated": "2026-12-04T19:41:33.088Z",
+    "lastUpdated": "2026-12-08T00:26:07.388Z",
     "websiteUrl": "https://www.middleburysnowbowl.com/"
   },
   {
@@ -2823,8 +2838,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.montedouard.com/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No explicit closing date for the 2026-27 ski season is mentioned on the provided pages.",
-    "lastUpdated": "2026-12-06T19:17:57.137Z",
+    "closingDateReasoning": "No closing date mentioned in the provided text.",
+    "lastUpdated": "2026-12-08T00:26:11.290Z",
     "websiteUrl": "https://www.montedouard.com/"
   },
   {
@@ -2836,12 +2851,10 @@
     "openingDate": null,
     "openingDateSource": "https://ski.montrigaud.com/home",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "The provided page content is empty and contains no information about the 2026-27 ski season opening date.",
     "closingDate": null,
     "closingDateSource": "https://ski.montrigaud.com/home",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "The provided page content is empty and contains no information about the 2026-27 ski season closing date.",
-    "lastUpdated": "2026-12-04T19:41:39.745Z",
+    "lastUpdated": "2026-12-08T00:26:23.633Z",
     "websiteUrl": "https://ski.montrigaud.com/home"
   },
   {
@@ -2972,12 +2985,12 @@
     "openingDate": "2026-12-11",
     "openingDateSource": "https://www.mountcain.com/opening-delayed-targeting-december-12-13-snow-depending/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page states 'We are now targeting Friday, December 11 / Saturday, December 12 – Sunday, December 13 for our Tentative Opening Weekend, snow depending.'",
+    "openingDateReasoning": "Page says 'We are now targeting Friday, December 11 / Saturday, December 12 – Sunday, December 13 for our Tentative Opening Weekend, snow depending.'",
     "closingDate": null,
     "closingDateSource": "https://www.mountcain.com/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 ski season is provided in the source text.",
-    "lastUpdated": "2026-12-06T19:18:48.700Z",
+    "closingDateReasoning": "No closing date mentioned for the 2026-27 ski season.",
+    "lastUpdated": "2026-12-08T00:26:28.719Z",
     "websiteUrl": "https://www.mountcain.com/"
   },
   {
@@ -3010,8 +3023,7 @@
     "closingDate": null,
     "closingDateSource": "https://www.mthigh.com/site/trails-and-conditions/conditions/snow-and-weather-report/snow-and-weather-report",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned in the provided text.",
-    "lastUpdated": "2026-12-04T19:41:51.858Z",
+    "lastUpdated": "2026-12-08T00:26:34.391Z",
     "websiteUrl": "https://www.mthigh.com"
   },
   {
@@ -3060,7 +3072,7 @@
     "closingDate": null,
     "closingDateSource": "https://mtvanhoevenberg.com/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:41:53.653Z",
+    "lastUpdated": "2026-12-08T00:26:36.289Z",
     "websiteUrl": "https://mtvanhoevenberg.com/"
   },
   {
@@ -3092,7 +3104,7 @@
     "closingDate": null,
     "closingDateSource": "https://mt-holiday.com/ski-and-snowboarding/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:41:55.841Z",
+    "lastUpdated": "2026-12-08T00:26:38.624Z",
     "websiteUrl": "https://mt-holiday.com/ski-and-snowboarding/"
   },
   {
@@ -3159,8 +3171,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.mountwashington.ca/the-mountain/conditions/grooming-report.html",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the page.",
-    "lastUpdated": "2026-12-06T19:19:26.224Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned in the text.",
+    "lastUpdated": "2026-12-08T00:26:44.600Z",
     "websiteUrl": "https://www.mountwashington.ca/"
   },
   {
@@ -3210,8 +3222,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.nayoro.co.jp/piyashiri/status/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the pages.",
-    "lastUpdated": "2026-12-06T19:19:41.656Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season was found in the provided content.",
+    "lastUpdated": "2026-12-08T00:26:52.745Z",
     "websiteUrl": "https://www.nayoro.co.jp/piyashiri/"
   },
   {
@@ -3226,7 +3238,7 @@
     "closingDate": null,
     "closingDateSource": "https://nelsonnordicski.ca/webcam/webcam.html",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:42:13.218Z",
+    "lastUpdated": "2026-12-08T00:26:54.698Z",
     "websiteUrl": "https://nelsonnordicski.ca/webcam/webcam.html"
   },
   {
@@ -3241,7 +3253,7 @@
     "closingDate": null,
     "closingDateSource": "https://nickelplatenordic.org/livecam/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:42:14.972Z",
+    "lastUpdated": "2026-12-08T00:26:56.585Z",
     "websiteUrl": "https://nickelplatenordic.org/livecam/"
   },
   {
@@ -3494,7 +3506,7 @@
     "closingDate": null,
     "closingDateSource": "https://skipaulbunyan.com/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:42:45.262Z",
+    "lastUpdated": "2026-12-08T00:27:03.202Z",
     "websiteUrl": "https://skipaulbunyan.com/"
   },
   {
@@ -3663,8 +3675,8 @@
     "closingDate": null,
     "closingDateSource": "https://en.portesdusoleil.com/in-winter/slope-and-lift-openings/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-2027 ski season was found on the provided pages.",
-    "lastUpdated": "2026-12-06T19:21:35.504Z",
+    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the provided pages.",
+    "lastUpdated": "2026-12-08T00:27:12.236Z",
     "websiteUrl": "https://en.portesdusoleil.com/"
   },
   {
@@ -3680,8 +3692,8 @@
     "closingDate": null,
     "closingDateSource": "https://powderridge.com/ski-ride/trail-map/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the provided pages.",
-    "lastUpdated": "2026-12-04T19:43:02.916Z",
+    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the pages.",
+    "lastUpdated": "2026-12-08T00:27:26.809Z",
     "websiteUrl": "https://powderridge.com"
   },
   {
@@ -3761,12 +3773,10 @@
     "openingDate": null,
     "openingDateSource": "https://www.rikertoutdoor.com/",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "The page content provided contains no information regarding the 2026-2027 opening date.",
     "closingDate": null,
     "closingDateSource": "https://www.rikertoutdoor.com/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "The page content provided contains no information regarding the 2026-2027 closing date.",
-    "lastUpdated": "2026-12-04T19:43:21.147Z",
+    "lastUpdated": "2026-12-08T00:27:46.872Z",
     "websiteUrl": "https://www.rikertoutdoor.com/"
   },
   {
@@ -3782,8 +3792,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.saddlebackmaine.com/mountain-report/snow--weather/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned in the provided text.",
-    "lastUpdated": "2026-12-04T19:43:28.887Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the pages.",
+    "lastUpdated": "2026-12-08T00:27:53.394Z",
     "websiteUrl": "https://www.saddlebackmaine.com"
   },
   {
@@ -3795,12 +3805,12 @@
     "openingDate": "2026-12-16",
     "openingDateSource": "https://www.saskadenasix.com/the-mountain/conditions",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says 'Anticipated Opening Day: Wednesday, December 16 Weather & Conditions Permitting' for the 2026/27 season",
+    "openingDateReasoning": "Page says 'Anticipated Opening Day: Wednesday, December 16 Weather & Conditions Permitting'",
     "closingDate": null,
     "closingDateSource": "https://www.saskadenasix.com/the-mountain/conditions",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date mentioned in the sources for the 2026-27 season",
-    "lastUpdated": "2026-12-06T19:22:10.178Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season was found in the provided content.",
+    "lastUpdated": "2026-12-08T00:27:57.758Z",
     "websiteUrl": "https://www.saskadenasix.com"
   },
   {
@@ -3812,12 +3822,10 @@
     "openingDate": null,
     "openingDateSource": "https://sasquatchmountain.ca/weather-and-conditions/",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "The provided page content does not contain any information regarding the 2026-27 ski season opening date.",
     "closingDate": null,
     "closingDateSource": "https://sasquatchmountain.ca/weather-and-conditions/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "The provided page content does not contain any information regarding the 2026-27 ski season closing date.",
-    "lastUpdated": "2026-12-04T19:43:37.816Z",
+    "lastUpdated": "2026-12-08T00:28:21.611Z",
     "websiteUrl": "https://sasquatchmountain.ca/"
   },
   {
@@ -3866,7 +3874,7 @@
     "closingDate": null,
     "closingDateSource": "https://www.shawneemt.com/snow-report/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:43:41.306Z",
+    "lastUpdated": "2026-12-08T00:28:25.245Z",
     "websiteUrl": "https://www.shawneemt.com"
   },
   {
@@ -3881,7 +3889,7 @@
     "closingDate": null,
     "closingDateSource": "https://www.hachimantai.co.jp/shimokura/lift/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:43:45.174Z",
+    "lastUpdated": "2026-12-08T00:28:28.864Z",
     "websiteUrl": "https://www.hachimantai.co.jp/livecamera1/"
   },
   {
@@ -3963,10 +3971,10 @@
     "openingDateConfidence": "high",
     "openingDateReasoning": "Page says 'With Opening Day slated for December 10, the countdown is officially on.'",
     "closingDate": null,
-    "closingDateSource": "https://bluewood.com/employment",
+    "closingDateSource": "https://bluewood.com/conditions",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "Page mentions general season range ('Our season typically runs from December to April') but no specific closing date for 2026-27 is provided.",
-    "lastUpdated": "2026-12-06T19:22:39.976Z",
+    "closingDateReasoning": "Employment page mentions generally that \"Our season typically runs from December to April,\" but no specific closing date is given.",
+    "lastUpdated": "2026-12-08T00:28:34.370Z",
     "websiteUrl": "https://bluewood.com"
   },
   {
@@ -3995,12 +4003,10 @@
     "openingDate": null,
     "openingDateSource": "https://skisawmill.com/ski-report-2/",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "No opening date information found on the provided pages.",
     "closingDate": null,
     "closingDateSource": "https://skisawmill.com/ski-report-2/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information found on the provided pages.",
-    "lastUpdated": "2026-12-04T19:43:57.075Z",
+    "lastUpdated": "2026-12-08T00:28:58.177Z",
     "websiteUrl": "https://skisawmill.com"
   },
   {
@@ -4015,7 +4021,7 @@
     "closingDate": null,
     "closingDateSource": "https://www.valleebleue.com/english/ski-et-planche-a-neige-en-famille-station-familiale-vallee-bleue/conditions-ski-pistes-neige/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:44:01.413Z",
+    "lastUpdated": "2026-12-08T00:29:05.400Z",
     "websiteUrl": "https://www.valleebleue.com/english/"
   },
   {
@@ -4087,21 +4093,6 @@
     "websiteUrl": "http://skismokey.ca/"
   },
   {
-    "id": "smugglers-notch-resort",
-    "name": "Smugglers' Notch Resort",
-    "region": "East",
-    "state": "VT",
-    "season": "2026-27",
-    "openingDate": null,
-    "openingDateSource": "https://www.smuggs.com/conditions/winter-report/",
-    "openingDateConfidence": "low",
-    "closingDate": null,
-    "closingDateSource": "https://www.smuggs.com/conditions/winter-report/",
-    "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:44:11.316Z",
-    "websiteUrl": "https://www.smuggs.com/"
-  },
-  {
     "id": "snow-king-mountain-resort",
     "name": "Snow King Mountain Resort",
     "region": "Rockies",
@@ -4114,8 +4105,8 @@
     "closingDate": null,
     "closingDateSource": "https://snowkingmountain.com/mountain/conditions/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-2027 winter season was found on the pages.",
-    "lastUpdated": "2026-12-04T19:44:15.318Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season was found in the text.",
+    "lastUpdated": "2026-12-08T00:29:16.461Z",
     "websiteUrl": "https://snowkingmountain.com"
   },
   {
@@ -4136,23 +4127,6 @@
     "websiteUrl": "https://snowridge.com"
   },
   {
-    "id": "snowstar",
-    "name": "Snowstar",
-    "region": "Midwest",
-    "state": "IL",
-    "season": "2026-27",
-    "openingDate": null,
-    "openingDateSource": "https://skisnowstar.com",
-    "openingDateConfidence": "low",
-    "openingDateReasoning": "The page mentions '2026-27 Season Open for Tubing Only' but does not state a specific opening date.",
-    "closingDate": null,
-    "closingDateSource": "https://skisnowstar.com/weather.html",
-    "closingDateConfidence": "low",
-    "closingDateReasoning": "No specific closing date for the 2026-2027 season is mentioned on the pages.",
-    "lastUpdated": "2026-12-06T19:23:40.345Z",
-    "websiteUrl": "https://skisnowstar.com"
-  },
-  {
     "id": "soldier-mountain",
     "name": "Soldier Mountain",
     "region": "Rockies",
@@ -4165,8 +4139,8 @@
     "closingDate": null,
     "closingDateSource": "https://opensnow.com/location/soldiermountain/snow-summary#report",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season was found in the provided text.",
-    "lastUpdated": "2026-12-06T19:23:46.104Z",
+    "closingDateReasoning": "The source content does not provide a closing date for the 2026-27 ski season.",
+    "lastUpdated": "2026-12-08T00:29:23.354Z",
     "websiteUrl": "https://soldiermountain.com/"
   },
   {
@@ -4246,12 +4220,10 @@
     "openingDate": null,
     "openingDateSource": "https://nordicski.net/steamboat-ski-touring-center/#",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "No opening date information found for the 2026-2027 ski season.",
     "closingDate": null,
     "closingDateSource": "https://nordicski.net/steamboat-ski-touring-center/#",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information found for the 2026-2027 ski season.",
-    "lastUpdated": "2026-12-04T19:44:24.921Z",
+    "lastUpdated": "2026-12-08T00:29:47.194Z",
     "websiteUrl": "https://nordicski.net/steamboat-ski-touring-center/"
   },
   {
@@ -4301,8 +4273,8 @@
     "closingDate": null,
     "closingDateSource": "https://sunlightmtn.com/the-mountain/snow-weather-report",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information was found on the provided pages.",
-    "lastUpdated": "2026-12-06T19:24:25.610Z",
+    "closingDateReasoning": "No closing date was found in the provided page content.",
+    "lastUpdated": "2026-12-08T00:29:55.542Z",
     "websiteUrl": "https://sunlightmtn.com"
   },
   {
@@ -4335,8 +4307,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.takasu.gr.jp/condition/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season was found in the provided text.",
-    "lastUpdated": "2026-12-06T19:24:43.000Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the provided pages.",
+    "lastUpdated": "2026-12-08T00:30:07.122Z",
     "websiteUrl": "https://www.takasu.gr.jp/"
   },
   {
@@ -4399,12 +4371,10 @@
     "openingDate": null,
     "openingDateSource": "https://skitenney.com/report/",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "The provided page content contains no opening date information for the 2026-2027 ski season.",
     "closingDate": null,
     "closingDateSource": "https://skitenney.com/report/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "The provided page content contains no closing date information for the 2026-2027 ski season.",
-    "lastUpdated": "2026-12-04T19:44:52.862Z",
+    "lastUpdated": "2026-12-08T00:30:30.910Z",
     "websiteUrl": "https://skitenney.com/"
   },
   {
@@ -4467,12 +4437,10 @@
     "openingDate": null,
     "openingDateSource": "https://skithrillhills.com/weather/",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "No opening date information found in the provided content.",
     "closingDate": null,
     "closingDateSource": "https://skithrillhills.com/weather/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information found in the provided content.",
-    "lastUpdated": "2026-12-04T19:44:56.587Z",
+    "lastUpdated": "2026-12-08T00:30:54.723Z",
     "websiteUrl": "https://skithrillhills.com/"
   },
   {
@@ -4552,12 +4520,10 @@
     "openingDate": null,
     "openingDateSource": "https://trollhaugen.com/snow-report",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "The provided page content does not mention an opening date for the 2026-27 season.",
     "closingDate": null,
     "closingDateSource": "https://trollhaugen.com/snow-report",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "The provided page content does not mention a closing date for the 2026-27 season.",
-    "lastUpdated": "2026-12-04T19:45:00.315Z",
+    "lastUpdated": "2026-12-08T00:31:18.577Z",
     "websiteUrl": "https://trollhaugen.com"
   },
   {
@@ -4606,7 +4572,7 @@
     "closingDate": null,
     "closingDateSource": "https://www.tyrolbasin.com",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:45:02.158Z",
+    "lastUpdated": "2026-12-08T00:31:20.526Z",
     "websiteUrl": "https://www.tyrolbasin.com"
   },
   {
@@ -4652,12 +4618,10 @@
     "openingDate": null,
     "openingDateSource": "https://westmountain.com/safety",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "The provided page content contains no information about the 2026-27 ski season opening date.",
     "closingDate": null,
     "closingDateSource": "https://westmountain.com/safety",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "The provided page content contains no information about the 2026-27 ski season closing date.",
-    "lastUpdated": "2026-12-04T19:45:05.749Z",
+    "lastUpdated": "2026-12-08T00:31:44.445Z",
     "websiteUrl": "https://westmountain.com"
   },
   {
@@ -4686,12 +4650,10 @@
     "openingDate": null,
     "openingDateSource": "https://whitegrass.com",
     "openingDateConfidence": "low",
-    "openingDateReasoning": "No opening date information found on the provided page content.",
     "closingDate": null,
     "closingDateSource": "https://whitegrass.com",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information found on the provided page content.",
-    "lastUpdated": "2026-12-04T19:45:08.473Z",
+    "lastUpdated": "2026-12-08T00:31:56.791Z",
     "websiteUrl": "https://whitegrass.com"
   },
   {
@@ -4740,7 +4702,7 @@
     "closingDate": null,
     "closingDateSource": "https://whiteface.com/mountain/conditions/",
     "closingDateConfidence": "low",
-    "lastUpdated": "2026-12-04T19:45:11.358Z",
+    "lastUpdated": "2026-12-08T00:31:59.799Z",
     "websiteUrl": "https://whiteface.com"
   },
   {
