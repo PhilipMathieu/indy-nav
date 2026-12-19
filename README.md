@@ -17,6 +17,7 @@ Unofficial opening and closing date tracker for [Indy Pass](https://www.indyskip
 - **Sortable columns:** click any column header to sort
 - **Confidence indicators:** tentative dates are shown in gray italics; the info popover shows the confidence, reasoning and source for each date
 - **Daily auto-updates:** GitHub Action runs each morning to check for newly announced dates
+- **MCP server:** a public, read-only Cloudflare Worker lets MCP clients search resorts and retrieve season dates
 
 ## How It Works
 
@@ -81,6 +82,19 @@ npx tsx scripts/fetch-closing-dates.ts
 npx tsx scripts/fetch-closing-dates.ts --force
 ```
 
+### Run the MCP server
+
+The Cloudflare Worker is a separate app so it does not affect the static site:
+
+```bash
+cd mcp-server
+npm install
+npm run dev
+```
+
+See [`mcp-server/README.md`](mcp-server/README.md) for the exposed tools and
+Cloudflare deployment instructions.
+
 ### Build for production
 
 ```bash
@@ -102,6 +116,7 @@ indy-nav/
 │   ├── cross-check-closing-dates.ts # OnTheSnow cross-check
 │   ├── fetch-resorts.ts        # Resort list scraper
 │   └── build-seed-data.ts      # URL lookup helper for adding new resorts
+├── mcp-server/                 # Cloudflare Worker exposing read-only MCP tools
 ├── src/
 │   ├── app/
 │   │   ├── layout.tsx
