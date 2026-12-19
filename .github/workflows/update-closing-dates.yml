@@ -70,3 +70,10 @@ jobs:
   deploy:
     needs: update-data
     uses: ./.github/workflows/deploy-pages.yml
+
+  deploy-mcp:
+    needs: update-data
+    uses: ./.github/workflows/deploy-mcp.yml
+    secrets:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

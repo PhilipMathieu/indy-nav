@@ -49,3 +49,21 @@ claude mcp add --transport http indy-nav https://<worker-url>/mcp
 This server intentionally has no authentication because it exposes only
 publicly available resort data. Do not add private data or write tools without
 adding authentication and authorization.
+
+## Automatic deployment
+
+GitHub Actions deploys the latest `main` after each successful daily date
+pipeline, after a weekly resort-list change, and on pushes that change the
+Worker or its inputs. Deployments are serialized; a manual run is available
+from the **Deploy MCP Server** workflow in the Actions tab. Failed deployments
+appear in Actions, and the next successful daily pipeline attempts deployment
+again.
+
+To enable deployment, configure these repository Actions secrets:
+
+- `CLOUDFLARE_ACCOUNT_ID`: the account ID for the Worker.
+- `CLOUDFLARE_API_TOKEN`: an account-scoped Cloudflare API token with permission
+  to deploy Workers. Cloudflare documents the **Edit Cloudflare Workers**
+  token template in its [GitHub Actions guide](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/).
+
+Restrict the token to the intended Cloudflare account and do not commit it.

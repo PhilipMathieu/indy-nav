@@ -93,7 +93,7 @@ npm run dev
 ```
 
 See [`mcp-server/README.md`](mcp-server/README.md) for the exposed tools and
-Cloudflare deployment instructions.
+Cloudflare deployment and automatic-update setup.
 
 ### Build for production
 
