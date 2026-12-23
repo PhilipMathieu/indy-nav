@@ -359,7 +359,16 @@ async function main() {
 
     const results = await Promise.all(
       batch.map(async (mapping) => {
-        const otsData = await fetchOtsData(mapping.otsPath);
+        let otsData: OtsData;
+        try {
+          otsData = await fetchOtsData(mapping.otsPath);
+        } catch (err) {
+          // One slow or unreachable page (e.g. a 15 s timeout) must not
+          // abort the whole run: the pipeline's results are only committed
+          // if this step succeeds. Skip the resort and count it instead.
+          tally(err instanceof Error ? `error ${err.name}` : "error");
+          return null;
+        }
         const mountain = mountainMap.get(mapping.id);
         if (!mountain) return null;
         return checkConflicts(mountain, otsData, mapping.otsPath, today);
