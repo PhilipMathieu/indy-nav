@@ -773,12 +773,12 @@
     "openingDate": "2026-12-26",
     "openingDateSource": "https://qkamura.or.jp/iwate/ski/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"2026/12/26(Sat)～2027/3/28(Sun) オープン(予定)\" and \"営業開始日を12月26日（土）【予定】に延期することとなりました\"",
+    "openingDateReasoning": "Page states '営業開始日を12月26日（土）【予定】に延期することとなりました'",
     "closingDate": "2027-03-28",
     "closingDateSource": "https://qkamura.or.jp/iwate/ski/",
     "closingDateConfidence": "high",
     "closingDateReasoning": "Page says \"2026/12/26(Sat)～2027/3/28(Sun) オープン(予定)\" and \"リフト券［2026年12月19日（土）～2027年3月28日（日）］\".",
-    "lastUpdated": "2026-12-22T17:54:01.094Z",
+    "lastUpdated": "2026-12-23T17:47:38.833Z",
     "websiteUrl": "https://qkamura.or.jp/iwate/ski/"
   },
   {
@@ -846,7 +846,7 @@
     "closingDateSource": "https://swain.com/swain-trail-report-2/",
     "closingDateConfidence": "low",
     "closingDateReasoning": "The trail report lists restaurant hours for 'Saturday, March 28th', which is the most specific operating date listed on the page.",
-    "lastUpdated": "2026-12-22T18:09:03.795Z",
+    "lastUpdated": "2026-12-23T17:49:20.257Z",
     "websiteUrl": "https://swain.com"
   },
   {
@@ -965,7 +965,7 @@
     "closingDateSource": "https://www.crystalmountain.com/snow",
     "closingDateConfidence": "medium",
     "closingDateReasoning": "The page states 'We plan to stay open for skiing and boarding through Thursday, December 24, from 9am – 4:30pm, weather permitting.'",
-    "lastUpdated": "2026-12-22T17:58:08.917Z",
+    "lastUpdated": "2026-12-23T17:48:09.161Z",
     "websiteUrl": "https://www.crystalmountain.com"
   },
   {
@@ -1311,8 +1311,8 @@
     "closingDate": null,
     "closingDateSource": "https://skiblackmountain.org/mountain-report",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No explicit closing date for the 2026-27 ski season is mentioned on the provided pages.",
-    "lastUpdated": "2026-12-22T17:55:37.875Z",
+    "closingDateReasoning": "No closing date for the 2026-27 ski season is provided in the text.",
+    "lastUpdated": "2026-12-23T17:47:43.872Z",
     "websiteUrl": "https://skiblackmountain.org"
   },
   {
@@ -1372,13 +1372,13 @@
     "season": "2026-27",
     "openingDate": "2026-12-26",
     "openingDateSource": "https://bousquetmountain.com/lift-trail-status/",
-    "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page states 'Target Opening date 12/26/26' and 'The plan is to make snow, push out our remaining piles and open Saturday, December 26, from 9 AM–4 PM.'",
+    "openingDateConfidence": "high",
+    "openingDateReasoning": "Target opening date is listed as 12/26/26 and the text states: 'open Saturday, December 26, from 9 AM–4 PM.'",
     "closingDate": null,
     "closingDateSource": "https://bousquetmountain.com/lift-trail-status/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 ski season was found on the pages.",
-    "lastUpdated": "2026-12-22T17:55:52.997Z",
+    "closingDateReasoning": "No closing date for the 2026-27 ski season was found in the provided sources.",
+    "lastUpdated": "2026-12-23T17:47:49.129Z",
     "websiteUrl": "https://bousquetmountain.com/"
   },
   {
@@ -1390,12 +1390,12 @@
     "openingDate": "2026-12-26",
     "openingDateSource": "https://www.clarkcountywi.gov/brucemound?fbclid=IwY2xjawGGKnNleHRuA2FlbQIxMAABHVI0TRWfgUqgH2E-x8t200vmclOlQI6wlMJneID4P6hL7n2rBYvFIMewtg_aem___GnBCZLiGgScH-L8YrkfA",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"Opening day moved to Saturday Dec 26th depending on conditions.\"",
+    "openingDateReasoning": "Page states: 'Opening day moved to Saturday Dec 26th depending on conditions.'",
     "closingDate": null,
     "closingDateSource": "https://www.clarkcountywi.gov/brucemound?fbclid=IwY2xjawGGKnNleHRuA2FlbQIxMAABHVI0TRWfgUqgH2E-x8t200vmclOlQI6wlMJneID4P6hL7n2rBYvFIMewtg_aem___GnBCZLiGgScH-L8YrkfA",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned in the provided text.",
-    "lastUpdated": "2026-12-22T17:55:57.574Z",
+    "closingDateReasoning": "No closing date mentioned in the provided text.",
+    "lastUpdated": "2026-12-23T17:47:53.502Z",
     "websiteUrl": "https://www.clarkcountywi.gov/brucemound?fbclid=IwY2xjawGGKnNleHRuA2FlbQIxMAABHVI0TRWfgUqgH2E-x8t200vmclOlQI6wlMJneID4P6hL7n2rBYvFIMewtg_aem___GnBCZLiGgScH-L8YrkfA"
   },
   {
@@ -1745,12 +1745,12 @@
     "openingDate": "2026-12-26",
     "openingDateSource": "https://www.cooperspur.com/conditions-report/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says 'We\\'re hoping to open on 12.26.26'",
+    "openingDateReasoning": "Page says \"We're hoping to open on 12.26.26\"",
     "closingDate": null,
     "closingDateSource": "https://www.cooperspur.com/conditions-report/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information was found on the provided pages.",
-    "lastUpdated": "2026-12-22T17:57:57.696Z",
+    "closingDateReasoning": "No closing date or end of season information was provided in the source text.",
+    "lastUpdated": "2026-12-23T17:48:02.723Z",
     "websiteUrl": "https://www.cooperspur.com"
   },
   {
@@ -2251,8 +2251,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.greatbearpark.com/trail-status/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No explicit closing date for the 2026-27 season is mentioned on the pages, though general park details indicate operation \"December through March (weather dependent)\".",
-    "lastUpdated": "2026-12-22T18:00:41.209Z",
+    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the page, only that the park features winter sports activities 'December through March (weather dependent)'.",
+    "lastUpdated": "2026-12-23T17:48:19.814Z",
     "websiteUrl": "https://www.greatbearpark.com"
   },
   {
@@ -2364,12 +2364,12 @@
     "openingDate": "2026-12-29",
     "openingDateSource": "https://www.hiruganokogen.com/news/3420/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says '営業開始日につきましては、12月26日からの寒気で積雪が見込められれば12月29日にオープンを目指します。' (Aiming to open on December 29th if snowfall is expected from the cold wave starting December 26th)",
+    "openingDateReasoning": "Page says \"営業開始日につきましては、12月26日からの寒気で積雪が見込められれば12月29日にオープンを目指します。\"",
     "closingDate": null,
     "closingDateSource": "https://www.hiruganokogen.com/condition/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information is available on the provided pages.",
-    "lastUpdated": "2026-12-22T18:01:14.184Z",
+    "closingDateReasoning": "No closing date found for the 2026-2027 season.",
+    "lastUpdated": "2026-12-23T17:48:28.917Z",
     "websiteUrl": "https://www.hiruganokogen.com/"
   },
   {
@@ -2419,8 +2419,8 @@
     "closingDate": null,
     "closingDateSource": "http://skihoodoo.com/the-mountain/mountain-conditions/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the page.",
-    "lastUpdated": "2026-12-22T18:01:29.702Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season is mentioned on the pages.",
+    "lastUpdated": "2026-12-23T17:48:32.283Z",
     "websiteUrl": "http://skihoodoo.com"
   },
   {
@@ -2449,12 +2449,12 @@
     "openingDate": "2026-12-26",
     "openingDateSource": "https://www.huffhills.com",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"Our new target opening day is Saturday, December 26th – the day after Christmas!\" with plans to be open \"weather and snow conditions permitting.\"",
+    "openingDateReasoning": "Page says \"Our new target opening day is Saturday, December 26th – the day after Christmas!\" with operating plans \"weather and snow conditions permitting\".",
     "closingDate": null,
     "closingDateSource": "https://www.huffhills.com/snowreport",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the page.",
-    "lastUpdated": "2026-12-22T18:01:39.568Z",
+    "closingDateReasoning": "No specific closing date for the 2026-27 season was mentioned on the page.",
+    "lastUpdated": "2026-12-23T17:48:36.183Z",
     "websiteUrl": "https://www.huffhills.com"
   },
   {
@@ -3241,8 +3241,8 @@
     "closingDate": null,
     "closingDateSource": "https://www.mtabram.com/winter/the-mountain-winter/mountain-report/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date mentioned in the text for the 2026-27 season.",
-    "lastUpdated": "2026-12-22T18:04:43.456Z",
+    "closingDateReasoning": "No closing date information was found in the provided page content.",
+    "lastUpdated": "2026-12-23T17:48:43.902Z",
     "websiteUrl": "https://mtabram.com/"
   },
   {
@@ -3320,12 +3320,12 @@
     "openingDate": "2026-12-24",
     "openingDateSource": "https://www.muikamachi.com/ski/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"【2026-27シーズン オープン延期のお知らせ】 2026-2027シーズンの営業開始を12月24日（木）にオープンを予定しており…\" and \"ムイカスノーリゾートの今シーズンの営業開始は12月24日予定。\"",
+    "openingDateReasoning": "Page says '【2026-27シーズン オープン延期のお知らせ】 2026-2027シーズンの営業開始を12月24日（木）にオープンを予定しており…'",
     "closingDate": null,
     "closingDateSource": "https://www.muikamachi.com/ski/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-2027 season is mentioned on the page.",
-    "lastUpdated": "2026-12-22T18:04:57.339Z",
+    "closingDateReasoning": "The provided text does not contain a closing date for the 2026-2027 season.",
+    "lastUpdated": "2026-12-23T17:48:46.885Z",
     "websiteUrl": "https://www.muikamachi.com/ski/"
   },
   {
@@ -3956,12 +3956,12 @@
     "openingDate": "2026-12-27",
     "openingDateSource": "https://www.shantycreek.com/ski/conditions-cams/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says 'We're shooting for Sunday, December 27 to kick off the ski season.'",
+    "openingDateReasoning": "Page says \"We're shooting for Sunday, December 27 to kick off the ski season.\"",
     "closingDate": null,
     "closingDateSource": "https://www.shantycreek.com/ski/conditions-cams/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No specific closing date for the 2026-27 season is mentioned on the provided pages.",
-    "lastUpdated": "2026-12-22T18:07:12.635Z",
+    "closingDateReasoning": "No closing date for the 2026-27 season was found in the text.",
+    "lastUpdated": "2026-12-23T17:48:52.605Z",
     "websiteUrl": "https://www.shantycreek.com"
   },
   {
@@ -4002,15 +4002,15 @@
     "region": "Japan",
     "state": "Iwate",
     "season": "2026-27",
-    "openingDate": "2026-12-26",
-    "openingDateSource": "https://www.hachimantai.co.jp/shimokura/lift/",
+    "openingDate": "2026-12-27",
+    "openingDateSource": "https://www.hachimantai.co.jp/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says \"12/19（土）オープン予定となっておりましたが、積雪量不足の為 12/26（土）オープン予定に延期する運びとなりました。 今後の降雪やゲレンデコンディションによっては日程が さらに前後する場合もございます。\" (opening postponed to December 26, 2026, conditions permitting)",
+    "openingDateReasoning": "Page says '12/19（土）オープン予定となっておりましたが、積雪量不足の為 12/27（日）オープン予定に延期する運びとなりました。 今後の降雪やゲレンデコンディションによっては日程が さらに前後する場合もございます。'",
     "closingDate": null,
     "closingDateSource": "https://www.hachimantai.co.jp/shimokura/lift/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date for the 2026-27 season was found in the provided page contents.",
-    "lastUpdated": "2026-12-22T18:07:23.982Z",
+    "closingDateReasoning": "No closing date found on the provided pages for the 2026-27 season.",
+    "lastUpdated": "2026-12-23T17:49:01.518Z",
     "websiteUrl": "https://www.hachimantai.co.jp/"
   },
   {
@@ -4111,8 +4111,8 @@
     "closingDate": null,
     "closingDateSource": "https://skilandfairbanks.com/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "Page mentions general season timing 'from Early Dec to end of April' but no specific 2026-27 closing date is provided.",
-    "lastUpdated": "2026-12-22T18:07:51.827Z",
+    "closingDateReasoning": "The text mentions a typical season running from 'Early Dec to end of April', but gives no specific closing date for the 2026-27 season.",
+    "lastUpdated": "2026-12-23T17:49:14.494Z",
     "websiteUrl": "https://skilandfairbanks.com/"
   },
   {
@@ -4440,12 +4440,12 @@
     "openingDate": "2026-12-26",
     "openingDateSource": "https://www.tazawako-ski.com/post-5897/",
     "openingDateConfidence": "medium",
-    "openingDateReasoning": "Page says 'The opening date is scheduled for Saturday, December 26th' due to postponement from December 19th.",
+    "openingDateReasoning": "Page says \"たざわ湖スキー場は12月26日（土）オープンを予定しておりますが、現在十分な積雪を確保できておりません。\" (Tazawako Snow Resort is scheduled to open on Saturday, December 26th, but currently we do not have enough snow.)",
     "closingDate": null,
     "closingDateSource": "https://www.tazawako-ski.com/",
     "closingDateConfidence": "low",
-    "closingDateReasoning": "No closing date information found on the provided pages.",
-    "lastUpdated": "2026-12-22T18:09:16.004Z",
+    "closingDateReasoning": "No closing date information is provided on the pages for the 2026-27 season.",
+    "lastUpdated": "2026-12-23T17:49:26.942Z",
     "websiteUrl": "https://www.tazawako-ski.com/"
   },
   {
